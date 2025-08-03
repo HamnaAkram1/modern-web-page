@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border box;
+
+}
+
+body{
+    font-family: "Nunito", sans-serif;
+}
+
+a{
+    text-decoration: none;
+    display:inline-block;
+}
+
+li{
+    list-style: none;
+}
+
+.navbar{
+    width: 90%;
+    margin: auto;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+}
+
+.nav-container{
+    padding: 2px 0;
+
+}
+.nav-container h2{
+    color: rgb(29,29,29);
+
+}
+
+.nav-container .nav{
+    justify-self: flex-end;
+    display:flex;
+    align-items: center;
+    gap:20px;
+}
+.nav-container .nav{
+    margin: 0 20px;
+    color: black;
+}
+
+.nav-container .nav .active{
+    background-color: #333;
+    color: white;
+    padding: 10px 30px;
+    border-radius: 30px;
+
+}
+
+.header{
+    width: 80%;
+    margin: 70px auto;
+}
+
+.container img{
+    width: 100%;
+}
+
+.container div h3{
+    font-size: 70px;
+    position: relative;
+}
+
+.container div h3::after{
+    content: "";
+    position: absolute;
+    background-color: rgb(23, 125, 165);
+    height: 3px;
+    width: 130px;
+    top: 100%;
+    left: 15%;
+}
+
+.container div p{
+    margin: 20px 0;
+}
+
+.container div a{
+    padding: 15px;
+    background-color: #333;
+    margin: 20px 0;
+    display: inline-block;
+    color: #fff;
+    border-radius: 10px;
+}
+
+img.headphone{
+    position: absolute;
+    top: -5%;
+    left: 5%;
+    opacity: .1;
+    z-index: -1;
+    width:600px ;
+}
+
+.footer{
+    margin: 100px 0 0 0;
+    background: #333;
+    padding: 100px 100px;
+}
+.footer .main-container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-gap: 2rem;
+}
+.main-container div h4{
+    color: rgb(41, 100, 177);
+    font-size: 25px;
+    margin: 10px 0;
+}
+
+.main-container div li{
+    cursor: pointer;
+    margin: 3px 0;
+}
+
+hr{
+    margin: 0px;
+    opacity: .4;
+}
+
+
